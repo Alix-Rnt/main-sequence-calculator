@@ -1,2 +1,2 @@
 # main-sequence-calculator
-A simple calculator wab app for the game Main Sequence
+A simple calculator web app for the game Main Sequence
