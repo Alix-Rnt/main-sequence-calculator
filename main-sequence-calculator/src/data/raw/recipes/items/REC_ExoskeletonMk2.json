@@ -1,0 +1,40 @@
+[
+  {
+    "Type": "Recipe",
+    "Name": "REC_ExoskeletonMk2",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Recipe'",
+    "Package": "/Game/Data/Recipes/REC_ExoskeletonMk2",
+    "Properties": {
+      "Name": "exoskeleton2",
+      "Output": {
+        "Item": {
+          "ObjectName": "Item'ITEM_ExoskeletonMk2'",
+          "ObjectPath": "/Game/Data/Items/ITEM_ExoskeletonMk2.0"
+        },
+        "Amount": 1
+      },
+      "Inputs": [
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_MaglevCoupling'",
+            "ObjectPath": "/Game/Data/Items/ITEM_MaglevCoupling.0"
+          },
+          "Amount": 20
+        },
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_Coolant'",
+            "ObjectPath": "/Game/Data/Items/ITEM_Coolant.0"
+          },
+          "Amount": 20
+        }
+      ],
+      "CraftingTime": 60,
+      "Crafter": {
+        "ObjectName": "Crafter'CRAFT_Armoury'",
+        "ObjectPath": "/Game/Data/Crafters/CRAFT_Armoury.0"
+      }
+    }
+  }
+]

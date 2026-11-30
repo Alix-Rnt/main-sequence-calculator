@@ -1,0 +1,33 @@
+[
+  {
+    "Type": "Recipe",
+    "Name": "REC_HullPlates",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Recipe'",
+    "Package": "/Game/Data/Recipes/REC_HullPlates",
+    "Properties": {
+      "Name": "hullplates",
+      "Output": {
+        "Item": {
+          "ObjectName": "Item'ITEM_HullPlates'",
+          "ObjectPath": "/Game/Data/Items/ITEM_HullPlates.0"
+        },
+        "Amount": 1
+      },
+      "Inputs": [
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_TitaniumPlates'",
+            "ObjectPath": "/Game/Data/Items/ITEM_TitaniumPlates.0"
+          },
+          "Amount": 2
+        }
+      ],
+      "CraftingTime": 120,
+      "Crafter": {
+        "ObjectName": "Crafter'CRAFT_Assembler'",
+        "ObjectPath": "/Game/Data/Crafters/CRAFT_Assembler.0"
+      }
+    }
+  }
+]

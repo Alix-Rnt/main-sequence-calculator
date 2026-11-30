@@ -1,0 +1,35 @@
+[
+  {
+    "Type": "Recipe",
+    "Name": "REC_Assembler",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Recipe'",
+    "Package": "/Game/Data/Recipes/Machines/REC_Assembler",
+    "Properties": {
+      "Output": {
+        "Amount": 1
+      },
+      "Inputs": [
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_LightweightFrame'",
+            "ObjectPath": "/Game/Data/Items/ITEM_LightweightFrame.0"
+          },
+          "Amount": 4
+        },
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_Servomotor'",
+            "ObjectPath": "/Game/Data/Items/ITEM_Servomotor.0"
+          },
+          "Amount": 2
+        }
+      ],
+      "CraftingTime": 60,
+      "Crafter": {
+        "ObjectName": "Crafter'CRAFT_Assembler'",
+        "ObjectPath": "/Game/Data/Crafters/CRAFT_Assembler.0"
+      }
+    }
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "Type": "Recipe",
+    "Name": "REC_RepairKit",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Recipe'",
+    "Package": "/Game/Data/Recipes/REC_RepairKit",
+    "Properties": {
+      "Name": "repairkit",
+      "Output": {
+        "Item": {
+          "ObjectName": "Item'ITEM_RepairKit'",
+          "ObjectPath": "/Game/Data/Items/ITEM_RepairKit.0"
+        },
+        "Amount": 1
+      },
+      "Inputs": [
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_LightweightFrame'",
+            "ObjectPath": "/Game/Data/Items/ITEM_LightweightFrame.0"
+          },
+          "Amount": 1
+        },
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_NickelPlates'",
+            "ObjectPath": "/Game/Data/Items/ITEM_NickelPlates.0"
+          },
+          "Amount": 1
+        }
+      ],
+      "CraftingTime": 45,
+      "Crafter": {
+        "ObjectName": "Crafter'CRAFT_Assembler'",
+        "ObjectPath": "/Game/Data/Crafters/CRAFT_Assembler.0"
+      }
+    }
+  }
+]

@@ -1,0 +1,33 @@
+[
+  {
+    "Type": "Recipe",
+    "Name": "REC_TitaniumPlates",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Recipe'",
+    "Package": "/Game/Data/Recipes/REC_TitaniumPlates",
+    "Properties": {
+      "Name": "titaniumplates",
+      "Output": {
+        "Item": {
+          "ObjectName": "Item'ITEM_TitaniumPlates'",
+          "ObjectPath": "/Game/Data/Items/ITEM_TitaniumPlates.0"
+        },
+        "Amount": 1
+      },
+      "Inputs": [
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_TitaniumOre'",
+            "ObjectPath": "/Game/Data/Items/ITEM_TitaniumOre.0"
+          },
+          "Amount": 1
+        }
+      ],
+      "CraftingTime": 90,
+      "Crafter": {
+        "ObjectName": "Crafter'CRAFT_Refinery'",
+        "ObjectPath": "/Game/Data/Crafters/CRAFT_Refinery.0"
+      }
+    }
+  }
+]

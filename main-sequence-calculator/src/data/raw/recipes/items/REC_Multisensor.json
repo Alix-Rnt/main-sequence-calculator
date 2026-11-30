@@ -1,0 +1,54 @@
+[
+  {
+    "Type": "Recipe",
+    "Name": "REC_Multisensor",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Recipe'",
+    "Package": "/Game/Data/Recipes/REC_Multisensor",
+    "Properties": {
+      "Name": "multisensor",
+      "Output": {
+        "Item": {
+          "ObjectName": "Item'ITEM_Multisensor'",
+          "ObjectPath": "/Game/Data/Items/ITEM_Multisensor.0"
+        },
+        "Amount": 1
+      },
+      "Inputs": [
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_ChromaticAlloy'",
+            "ObjectPath": "/Game/Data/Items/ITEM_ChromaticAlloy.0"
+          },
+          "Amount": 3
+        },
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_Lonsdaleite'",
+            "ObjectPath": "/Game/Data/Items/ITEM_Lonsdaleite.0"
+          },
+          "Amount": 3
+        },
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_EncodedSimulationMatrix'",
+            "ObjectPath": "/Game/Data/Items/ITEM_EncodedSimulationMatrix.0"
+          },
+          "Amount": 1
+        },
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_SuperconductorCoil'",
+            "ObjectPath": "/Game/Data/Items/ITEM_SuperconductorCoil.0"
+          },
+          "Amount": 1
+        }
+      ],
+      "CraftingTime": 180,
+      "Crafter": {
+        "ObjectName": "Crafter'CRAFT_AdvancedAssembler'",
+        "ObjectPath": "/Game/Data/Crafters/CRAFT_AdvancedAssembler.0"
+      }
+    }
+  }
+]

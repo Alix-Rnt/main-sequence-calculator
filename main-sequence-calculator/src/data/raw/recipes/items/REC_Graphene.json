@@ -1,0 +1,33 @@
+[
+  {
+    "Type": "Recipe",
+    "Name": "REC_Graphene",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Recipe'",
+    "Package": "/Game/Data/Recipes/REC_Graphene",
+    "Properties": {
+      "Name": "graphene",
+      "Output": {
+        "Item": {
+          "ObjectName": "Item'ITEM_Graphene'",
+          "ObjectPath": "/Game/Data/Items/ITEM_Graphene.0"
+        },
+        "Amount": 1
+      },
+      "Inputs": [
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_Graphite'",
+            "ObjectPath": "/Game/Data/Items/ITEM_Graphite.0"
+          },
+          "Amount": 1
+        }
+      ],
+      "CraftingTime": 90,
+      "Crafter": {
+        "ObjectName": "Crafter'CRAFT_Refinery'",
+        "ObjectPath": "/Game/Data/Crafters/CRAFT_Refinery.0"
+      }
+    }
+  }
+]

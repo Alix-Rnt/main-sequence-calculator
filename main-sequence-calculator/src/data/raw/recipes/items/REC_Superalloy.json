@@ -1,0 +1,47 @@
+[
+  {
+    "Type": "Recipe",
+    "Name": "REC_Superalloy",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Recipe'",
+    "Package": "/Game/Data/Recipes/REC_Superalloy",
+    "Properties": {
+      "Name": "superalloy",
+      "Output": {
+        "Item": {
+          "ObjectName": "Item'ITEM_Superalloy'",
+          "ObjectPath": "/Game/Data/Items/ITEM_Superalloy.0"
+        },
+        "Amount": 1
+      },
+      "Inputs": [
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_EnrichedTitaniumOre'",
+            "ObjectPath": "/Game/Data/Items/ITEM_EnrichedTitaniumOre.0"
+          },
+          "Amount": 1
+        },
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_EnrichedNickelOre'",
+            "ObjectPath": "/Game/Data/Items/ITEM_EnrichedNickelOre.0"
+          },
+          "Amount": 1
+        },
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_EnrichedCobaltOre'",
+            "ObjectPath": "/Game/Data/Items/ITEM_EnrichedCobaltOre.0"
+          },
+          "Amount": 1
+        }
+      ],
+      "CraftingTime": 120,
+      "Crafter": {
+        "ObjectName": "Crafter'CRAFT_Enrichment'",
+        "ObjectPath": "/Game/Data/Crafters/CRAFT_Enrichment.0"
+      }
+    }
+  }
+]

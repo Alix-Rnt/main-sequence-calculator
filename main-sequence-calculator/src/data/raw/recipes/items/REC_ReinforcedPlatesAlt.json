@@ -1,0 +1,40 @@
+[
+  {
+    "Type": "Recipe",
+    "Name": "REC_ReinforcedPlatesAlt",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Recipe'",
+    "Package": "/Game/Data/Recipes/REC_ReinforcedPlatesAlt",
+    "Properties": {
+      "Name": "reinforcedplatealt",
+      "Output": {
+        "Item": {
+          "ObjectName": "Item'ITEM_ReinforcedPlates'",
+          "ObjectPath": "/Game/Data/Items/ITEM_ReinforcedPlates.0"
+        },
+        "Amount": 1
+      },
+      "Inputs": [
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_HullPlates'",
+            "ObjectPath": "/Game/Data/Items/ITEM_HullPlates.0"
+          },
+          "Amount": 3
+        },
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_Superalloy'",
+            "ObjectPath": "/Game/Data/Items/ITEM_Superalloy.0"
+          },
+          "Amount": 3
+        }
+      ],
+      "CraftingTime": 90,
+      "Crafter": {
+        "ObjectName": "Crafter'CRAFT_AdvancedAssembler'",
+        "ObjectPath": "/Game/Data/Crafters/CRAFT_AdvancedAssembler.0"
+      }
+    }
+  }
+]

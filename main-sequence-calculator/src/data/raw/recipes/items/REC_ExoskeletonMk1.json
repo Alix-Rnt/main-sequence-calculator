@@ -1,0 +1,40 @@
+[
+  {
+    "Type": "Recipe",
+    "Name": "REC_ExoskeletonMk1",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Recipe'",
+    "Package": "/Game/Data/Recipes/REC_ExoskeletonMk1",
+    "Properties": {
+      "Name": "exoskeleton1",
+      "Output": {
+        "Item": {
+          "ObjectName": "Item'ITEM_ExoskeletonMk1'",
+          "ObjectPath": "/Game/Data/Items/ITEM_ExoskeletonMk1.0"
+        },
+        "Amount": 1
+      },
+      "Inputs": [
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_Servomotor'",
+            "ObjectPath": "/Game/Data/Items/ITEM_Servomotor.0"
+          },
+          "Amount": 30
+        },
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_Capacitor'",
+            "ObjectPath": "/Game/Data/Items/ITEM_Capacitor.0"
+          },
+          "Amount": 20
+        }
+      ],
+      "CraftingTime": 60,
+      "Crafter": {
+        "ObjectName": "Crafter'CRAFT_Armoury'",
+        "ObjectPath": "/Game/Data/Crafters/CRAFT_Armoury.0"
+      }
+    }
+  }
+]

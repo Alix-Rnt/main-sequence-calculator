@@ -1,0 +1,37 @@
+[
+  {
+    "Type": "Recipe",
+    "Name": "REC_EnrichedCobaltPlates",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Recipe'",
+    "Package": "/Game/Data/Recipes/REC_EnrichedCobaltPlates",
+    "Properties": {
+      "Name": "enrichedcobaltplates",
+      "OverrideIcon": {
+        "ObjectName": "Texture2D'T_EnrichedCobaltPlates'",
+        "ObjectPath": "/Game/Materials/Icons/Items/T_EnrichedCobaltPlates.0"
+      },
+      "Output": {
+        "Item": {
+          "ObjectName": "Item'ITEM_CobaltPlates'",
+          "ObjectPath": "/Game/Data/Items/ITEM_CobaltPlates.0"
+        },
+        "Amount": 3
+      },
+      "Inputs": [
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_EnrichedCobaltOre'",
+            "ObjectPath": "/Game/Data/Items/ITEM_EnrichedCobaltOre.0"
+          },
+          "Amount": 1
+        }
+      ],
+      "CraftingTime": 180,
+      "Crafter": {
+        "ObjectName": "Crafter'CRAFT_Refinery'",
+        "ObjectPath": "/Game/Data/Crafters/CRAFT_Refinery.0"
+      }
+    }
+  }
+]

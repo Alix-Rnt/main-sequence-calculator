@@ -1,0 +1,39 @@
+[
+  {
+    "Type": "Recipe",
+    "Name": "REC_UpgradesShipSpeed_2",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Recipe'",
+    "Package": "/Game/Data/Recipes/REC_UpgradesShipSpeed_2",
+    "Properties": {
+      "Output": {
+        "Item": {
+          "ObjectName": "Item'ITEM_UpgradeShipSpeed_2'",
+          "ObjectPath": "/Game/Data/Items/ITEM_UpgradeShipSpeed_2.0"
+        },
+        "Amount": 1
+      },
+      "Inputs": [
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_UpgradeShipSpeed_1'",
+            "ObjectPath": "/Game/Data/Items/ITEM_UpgradeShipSpeed_1.0"
+          },
+          "Amount": 2
+        },
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_CobaltPlates'",
+            "ObjectPath": "/Game/Data/Items/ITEM_CobaltPlates.0"
+          },
+          "Amount": 10
+        }
+      ],
+      "CraftingTime": 90,
+      "Crafter": {
+        "ObjectName": "Crafter'CRAFT_Enrichment'",
+        "ObjectPath": "/Game/Data/Crafters/CRAFT_Enrichment.0"
+      }
+    }
+  }
+]

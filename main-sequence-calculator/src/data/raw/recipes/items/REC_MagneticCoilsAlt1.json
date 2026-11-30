@@ -1,0 +1,44 @@
+[
+  {
+    "Type": "Recipe",
+    "Name": "REC_MagneticCoilsAlt1",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Recipe'",
+    "Package": "/Game/Data/Recipes/REC_MagneticCoilsAlt1",
+    "Properties": {
+      "Name": "magneticcoils2",
+      "OverrideIcon": {
+        "ObjectName": "Texture2D'T_MagneticCoilAlt'",
+        "ObjectPath": "/Game/Materials/Icons/Items/T_MagneticCoilAlt.0"
+      },
+      "Output": {
+        "Item": {
+          "ObjectName": "Item'ITEM_MagneticCoils'",
+          "ObjectPath": "/Game/Data/Items/ITEM_MagneticCoils.0"
+        },
+        "Amount": 8
+      },
+      "Inputs": [
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_NickelPlates'",
+            "ObjectPath": "/Game/Data/Items/ITEM_NickelPlates.0"
+          },
+          "Amount": 2
+        },
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_CobaltPlates'",
+            "ObjectPath": "/Game/Data/Items/ITEM_CobaltPlates.0"
+          },
+          "Amount": 2
+        }
+      ],
+      "CraftingTime": 120,
+      "Crafter": {
+        "ObjectName": "Crafter'CRAFT_Assembler'",
+        "ObjectPath": "/Game/Data/Crafters/CRAFT_Assembler.0"
+      }
+    }
+  }
+]

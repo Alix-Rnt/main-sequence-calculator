@@ -1,0 +1,47 @@
+[
+  {
+    "Type": "Recipe",
+    "Name": "REC_Missile",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Recipe'",
+    "Package": "/Game/Data/Recipes/REC_Missile",
+    "Properties": {
+      "Name": "missile",
+      "Output": {
+        "Item": {
+          "ObjectName": "Item'ITEM_Missile'",
+          "ObjectPath": "/Game/Data/Items/ITEM_Missile.0"
+        },
+        "Amount": 1
+      },
+      "Inputs": [
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_HullPlates'",
+            "ObjectPath": "/Game/Data/Items/ITEM_HullPlates.0"
+          },
+          "Amount": 1
+        },
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_ContainmentCoil'",
+            "ObjectPath": "/Game/Data/Items/ITEM_ContainmentCoil.0"
+          },
+          "Amount": 1
+        },
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_Coolant'",
+            "ObjectPath": "/Game/Data/Items/ITEM_Coolant.0"
+          },
+          "Amount": 4
+        }
+      ],
+      "CraftingTime": 180,
+      "Crafter": {
+        "ObjectName": "Crafter'CRAFT_Assembler'",
+        "ObjectPath": "/Game/Data/Crafters/CRAFT_Assembler.0"
+      }
+    }
+  }
+]

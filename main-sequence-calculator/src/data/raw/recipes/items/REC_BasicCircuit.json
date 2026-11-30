@@ -1,0 +1,40 @@
+[
+  {
+    "Type": "Recipe",
+    "Name": "REC_BasicCircuit",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Recipe'",
+    "Package": "/Game/Data/Recipes/REC_BasicCircuit",
+    "Properties": {
+      "Name": "basiccircuit",
+      "Output": {
+        "Item": {
+          "ObjectName": "Item'ITEM_BasicCircuit'",
+          "ObjectPath": "/Game/Data/Items/ITEM_BasicCircuit.0"
+        },
+        "Amount": 1
+      },
+      "Inputs": [
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_SiliconWafers'",
+            "ObjectPath": "/Game/Data/Items/ITEM_SiliconWafers.0"
+          },
+          "Amount": 2
+        },
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_MagneticCoils'",
+            "ObjectPath": "/Game/Data/Items/ITEM_MagneticCoils.0"
+          },
+          "Amount": 2
+        }
+      ],
+      "CraftingTime": 180,
+      "Crafter": {
+        "ObjectName": "Crafter'CRAFT_Assembler'",
+        "ObjectPath": "/Game/Data/Crafters/CRAFT_Assembler.0"
+      }
+    }
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "Type": "Recipe",
+    "Name": "REC_EnrichedTitaniumPlates",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Recipe'",
+    "Package": "/Game/Data/Recipes/REC_EnrichedTitaniumPlates",
+    "Properties": {
+      "Name": "enrichedtitaniumplates",
+      "OverrideIcon": {
+        "ObjectName": "Texture2D'T_EnrichedTitaniumPlates'",
+        "ObjectPath": "/Game/Materials/Icons/Items/T_EnrichedTitaniumPlates.0"
+      },
+      "Output": {
+        "Item": {
+          "ObjectName": "Item'ITEM_TitaniumPlates'",
+          "ObjectPath": "/Game/Data/Items/ITEM_TitaniumPlates.0"
+        },
+        "Amount": 3
+      },
+      "Inputs": [
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_EnrichedTitaniumOre'",
+            "ObjectPath": "/Game/Data/Items/ITEM_EnrichedTitaniumOre.0"
+          },
+          "Amount": 1
+        }
+      ],
+      "CraftingTime": 180,
+      "Crafter": {
+        "ObjectName": "Crafter'CRAFT_Refinery'",
+        "ObjectPath": "/Game/Data/Crafters/CRAFT_Refinery.0"
+      }
+    }
+  }
+]

@@ -1,0 +1,33 @@
+[
+  {
+    "Type": "Recipe",
+    "Name": "REC_SuperalloyFrame",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Recipe'",
+    "Package": "/Game/Data/Recipes/REC_SuperalloyFrame",
+    "Properties": {
+      "Name": "superalloyframe",
+      "Output": {
+        "Item": {
+          "ObjectName": "Item'ITEM_SuperalloyFrame'",
+          "ObjectPath": "/Game/Data/Items/ITEM_SuperalloyFrame.0"
+        },
+        "Amount": 1
+      },
+      "Inputs": [
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_Superalloy'",
+            "ObjectPath": "/Game/Data/Items/ITEM_Superalloy.0"
+          },
+          "Amount": 3
+        }
+      ],
+      "CraftingTime": 360,
+      "Crafter": {
+        "ObjectName": "Crafter'CRAFT_AdvancedAssembler'",
+        "ObjectPath": "/Game/Data/Crafters/CRAFT_AdvancedAssembler.0"
+      }
+    }
+  }
+]

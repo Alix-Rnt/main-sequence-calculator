@@ -1,0 +1,37 @@
+[
+  {
+    "Type": "Recipe",
+    "Name": "REC_EnrichedNickelPlates",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Recipe'",
+    "Package": "/Game/Data/Recipes/REC_EnrichedNickelPlates",
+    "Properties": {
+      "Name": "enrichednickelplates",
+      "OverrideIcon": {
+        "ObjectName": "Texture2D'T_EnrichedNickelPlates'",
+        "ObjectPath": "/Game/Materials/Icons/Items/T_EnrichedNickelPlates.0"
+      },
+      "Output": {
+        "Item": {
+          "ObjectName": "Item'ITEM_NickelPlates'",
+          "ObjectPath": "/Game/Data/Items/ITEM_NickelPlates.0"
+        },
+        "Amount": 3
+      },
+      "Inputs": [
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_EnrichedNickelOre'",
+            "ObjectPath": "/Game/Data/Items/ITEM_EnrichedNickelOre.0"
+          },
+          "Amount": 1
+        }
+      ],
+      "CraftingTime": 180,
+      "Crafter": {
+        "ObjectName": "Crafter'CRAFT_Refinery'",
+        "ObjectPath": "/Game/Data/Crafters/CRAFT_Refinery.0"
+      }
+    }
+  }
+]

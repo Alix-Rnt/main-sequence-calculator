@@ -1,0 +1,40 @@
+[
+  {
+    "Type": "Recipe",
+    "Name": "REC_ServoPlates",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Recipe'",
+    "Package": "/Game/Data/Recipes/REC_ServoPlates",
+    "Properties": {
+      "Name": "servoplates",
+      "Output": {
+        "Item": {
+          "ObjectName": "Item'ITEM_ServoPlates'",
+          "ObjectPath": "/Game/Data/Items/ITEM_ServoPlates.0"
+        },
+        "Amount": 1
+      },
+      "Inputs": [
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_ReinforcedPlates'",
+            "ObjectPath": "/Game/Data/Items/ITEM_ReinforcedPlates.0"
+          },
+          "Amount": 2
+        },
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_MaglevCoupling'",
+            "ObjectPath": "/Game/Data/Items/ITEM_MaglevCoupling.0"
+          },
+          "Amount": 2
+        }
+      ],
+      "CraftingTime": 180,
+      "Crafter": {
+        "ObjectName": "Crafter'CRAFT_AdvancedAssembler'",
+        "ObjectPath": "/Game/Data/Crafters/CRAFT_AdvancedAssembler.0"
+      }
+    }
+  }
+]

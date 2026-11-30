@@ -1,0 +1,47 @@
+[
+  {
+    "Type": "Recipe",
+    "Name": "REC_ContainmentCoil",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Recipe'",
+    "Package": "/Game/Data/Recipes/REC_ContainmentCoil",
+    "Properties": {
+      "Name": "containmentcoil",
+      "Output": {
+        "Item": {
+          "ObjectName": "Item'ITEM_ContainmentCoil'",
+          "ObjectPath": "/Game/Data/Items/ITEM_ContainmentCoil.0"
+        },
+        "Amount": 1
+      },
+      "Inputs": [
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_MagneticCoils'",
+            "ObjectPath": "/Game/Data/Items/ITEM_MagneticCoils.0"
+          },
+          "Amount": 3
+        },
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_Capacitor'",
+            "ObjectPath": "/Game/Data/Items/ITEM_Capacitor.0"
+          },
+          "Amount": 1
+        },
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_BasicCircuit'",
+            "ObjectPath": "/Game/Data/Items/ITEM_BasicCircuit.0"
+          },
+          "Amount": 1
+        }
+      ],
+      "CraftingTime": 180,
+      "Crafter": {
+        "ObjectName": "Crafter'CRAFT_Assembler'",
+        "ObjectPath": "/Game/Data/Crafters/CRAFT_Assembler.0"
+      }
+    }
+  }
+]

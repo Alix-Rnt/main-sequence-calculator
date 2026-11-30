@@ -1,0 +1,1340 @@
+[
+  {
+    "name": "advancedcircuits",
+    "output": {
+      "itemName": "AdvancedCircuits",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "DetectorArray",
+        "amount": 3
+      },
+      {
+        "itemName": "BasicCircuit",
+        "amount": 3
+      },
+      {
+        "itemName": "Superalloy",
+        "amount": 1
+      },
+      {
+        "itemName": "Coolant",
+        "amount": 6
+      }
+    ],
+    "craftingTime": 12,
+    "crafter": "AdvancedAssembler"
+  },
+  {
+    "name": "advancedplates",
+    "output": {
+      "itemName": "AdvancedPlates",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "ChromaticAlloy",
+        "amount": 6
+      },
+      {
+        "itemName": "ChitinComposite",
+        "amount": 6
+      },
+      {
+        "itemName": "ReinforcedPlates",
+        "amount": 2
+      },
+      {
+        "itemName": "Multisensor",
+        "amount": 1
+      }
+    ],
+    "craftingTime": 12,
+    "crafter": "AdvancedAssembler"
+  },
+  {
+    "name": "alphaprotein",
+    "output": {
+      "itemName": "AlphaProtein",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "Xenoeukarya",
+        "amount": 1
+      },
+      {
+        "itemName": "Enzyme",
+        "amount": 1
+      },
+      {
+        "itemName": "Nutrients",
+        "amount": 2
+      }
+    ],
+    "craftingTime": 4,
+    "crafter": "GrowthChamber"
+  },
+  {
+    "name": "backpack1",
+    "output": {
+      "itemName": "BackpackMk1",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "HullPlates",
+        "amount": 10
+      },
+      {
+        "itemName": "LightweightFrame",
+        "amount": 10
+      }
+    ],
+    "craftingTime": 2,
+    "crafter": "Armoury"
+  },
+  {
+    "name": "backpack2",
+    "output": {
+      "itemName": "BackpackMk2",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "ReinforcedPlates",
+        "amount": 10
+      },
+      {
+        "itemName": "Graphene",
+        "amount": 20
+      }
+    ],
+    "craftingTime": 2,
+    "crafter": "Armoury"
+  },
+  {
+    "name": "backpack3",
+    "output": {
+      "itemName": "BackpackMk3",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "SuperalloyFrame",
+        "amount": 10
+      },
+      {
+        "itemName": "Biolattice",
+        "amount": 10
+      }
+    ],
+    "craftingTime": 2,
+    "crafter": "Armoury"
+  },
+  {
+    "name": "basiccircuit",
+    "output": {
+      "itemName": "BasicCircuit",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "SiliconWafers",
+        "amount": 2
+      },
+      {
+        "itemName": "MagneticCoils",
+        "amount": 2
+      }
+    ],
+    "craftingTime": 6,
+    "crafter": "Assembler"
+  },
+  {
+    "name": "basicmotor",
+    "output": {
+      "itemName": "BasicMotor",
+      "amount": 2
+    },
+    "inputs": [
+      {
+        "itemName": "TitaniumPlates",
+        "amount": 1
+      }
+    ],
+    "craftingTime": 2,
+    "crafter": "Assembler"
+  },
+  {
+    "name": "betaprotein",
+    "output": {
+      "itemName": "BetaProtein",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "Xenoarchaea",
+        "amount": 1
+      },
+      {
+        "itemName": "Enzyme",
+        "amount": 1
+      },
+      {
+        "itemName": "Nutrients",
+        "amount": 2
+      }
+    ],
+    "craftingTime": 4,
+    "crafter": "GrowthChamber"
+  },
+  {
+    "name": "biolattice",
+    "output": {
+      "itemName": "Biolattice",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "AlphaProtein",
+        "amount": 2
+      },
+      {
+        "itemName": "BetaProtein",
+        "amount": 2
+      },
+      {
+        "itemName": "Nutrients",
+        "amount": 4
+      }
+    ],
+    "craftingTime": 4,
+    "crafter": "GrowthChamber"
+  },
+  {
+    "name": "capacitor",
+    "output": {
+      "itemName": "Capacitor",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "NickelPlates",
+        "amount": 2
+      },
+      {
+        "itemName": "TitaniumPlates",
+        "amount": 1
+      }
+    ],
+    "craftingTime": 4,
+    "crafter": "Assembler"
+  },
+  {
+    "name": "chitincomposite",
+    "output": {
+      "itemName": "ChitinComposite",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "Biolattice",
+        "amount": 6
+      },
+      {
+        "itemName": "Graphene",
+        "amount": 3
+      },
+      {
+        "itemName": "ReinforcedGlass",
+        "amount": 3
+      },
+      {
+        "itemName": "Enzyme",
+        "amount": 12
+      }
+    ],
+    "craftingTime": 12,
+    "crafter": "AdvancedAssembler"
+  },
+  {
+    "name": "chromaticalloy",
+    "output": {
+      "itemName": "ChromaticAlloy",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "IridiumPlates",
+        "amount": 6
+      },
+      {
+        "itemName": "Superalloy",
+        "amount": 3
+      }
+    ],
+    "craftingTime": 6,
+    "crafter": "Enrichment"
+  },
+  {
+    "name": "cobaltplates",
+    "output": {
+      "itemName": "CobaltPlates",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "CobaltOre",
+        "amount": 1
+      }
+    ],
+    "craftingTime": 3,
+    "crafter": "Refinery"
+  },
+  {
+    "name": "cobaltsynthesis",
+    "output": {
+      "itemName": "CobaltOre",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "Protomatter",
+        "amount": 2
+      }
+    ],
+    "craftingTime": 2,
+    "crafter": "Enrichment"
+  },
+  {
+    "name": "containmentcoil",
+    "output": {
+      "itemName": "ContainmentCoil",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "MagneticCoils",
+        "amount": 3
+      },
+      {
+        "itemName": "Capacitor",
+        "amount": 1
+      },
+      {
+        "itemName": "BasicCircuit",
+        "amount": 1
+      }
+    ],
+    "craftingTime": 6,
+    "crafter": "Assembler"
+  },
+  {
+    "name": "coolant",
+    "output": {
+      "itemName": "Coolant",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "NitrogenGas",
+        "amount": 2
+      }
+    ],
+    "craftingTime": 2,
+    "crafter": "Enrichment"
+  },
+  {
+    "name": "detectorarray",
+    "output": {
+      "itemName": "DetectorArray",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "Graphene",
+        "amount": 2
+      },
+      {
+        "itemName": "CobaltPlates",
+        "amount": 2
+      },
+      {
+        "itemName": "BasicCircuit",
+        "amount": 1
+      }
+    ],
+    "craftingTime": 6,
+    "crafter": "Assembler"
+  },
+  {
+    "name": "emptysimulationmatrix",
+    "output": {
+      "itemName": "EmptySimulationMatrix",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "AdvancedCircuits",
+        "amount": 2
+      },
+      {
+        "itemName": "Lonsdaleite",
+        "amount": 1
+      }
+    ],
+    "craftingTime": 6,
+    "crafter": "AdvancedAssembler"
+  },
+  {
+    "name": "encodedsimulationmatrix",
+    "output": {
+      "itemName": "EncodedSimulationMatrix",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "EmptySimulationMatrix",
+        "amount": 1
+      },
+      {
+        "itemName": "StellarSurveyData",
+        "amount": 1
+      }
+    ],
+    "craftingTime": 30,
+    "crafter": "Supercomputer"
+  },
+  {
+    "name": "enrichedcobaltore",
+    "output": {
+      "itemName": "EnrichedCobaltOre",
+      "amount": 2
+    },
+    "inputs": [
+      {
+        "itemName": "CobaltOre",
+        "amount": 3
+      }
+    ],
+    "craftingTime": 3,
+    "crafter": "Enrichment"
+  },
+  {
+    "name": "enrichedcobaltplates",
+    "output": {
+      "itemName": "CobaltPlates",
+      "amount": 3
+    },
+    "inputs": [
+      {
+        "itemName": "EnrichedCobaltOre",
+        "amount": 1
+      }
+    ],
+    "craftingTime": 6,
+    "crafter": "Refinery"
+  },
+  {
+    "name": "enrichedfuel",
+    "output": {
+      "itemName": "EnrichedFuel",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "HydrogenFuel",
+        "amount": 1
+      }
+    ],
+    "craftingTime": 3,
+    "crafter": "Enrichment"
+  },
+  {
+    "name": "enrichednickelore",
+    "output": {
+      "itemName": "EnrichedNickelOre",
+      "amount": 2
+    },
+    "inputs": [
+      {
+        "itemName": "NickelOre",
+        "amount": 3
+      }
+    ],
+    "craftingTime": 3,
+    "crafter": "Enrichment"
+  },
+  {
+    "name": "enrichednickelplates",
+    "output": {
+      "itemName": "NickelPlates",
+      "amount": 3
+    },
+    "inputs": [
+      {
+        "itemName": "EnrichedNickelOre",
+        "amount": 1
+      }
+    ],
+    "craftingTime": 6,
+    "crafter": "Refinery"
+  },
+  {
+    "name": "enrichedtitaniumore",
+    "output": {
+      "itemName": "EnrichedTitaniumOre",
+      "amount": 2
+    },
+    "inputs": [
+      {
+        "itemName": "TitaniumOre",
+        "amount": 3
+      }
+    ],
+    "craftingTime": 3,
+    "crafter": "Enrichment"
+  },
+  {
+    "name": "enrichedtitaniumplates",
+    "output": {
+      "itemName": "TitaniumPlates",
+      "amount": 3
+    },
+    "inputs": [
+      {
+        "itemName": "EnrichedTitaniumOre",
+        "amount": 1
+      }
+    ],
+    "craftingTime": 6,
+    "crafter": "Refinery"
+  },
+  {
+    "name": "Enzyme",
+    "output": {
+      "itemName": "Enzyme",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "Xenobacteria",
+        "amount": 1
+      },
+      {
+        "itemName": "Nutrients",
+        "amount": 2
+      }
+    ],
+    "craftingTime": 2,
+    "crafter": "GrowthChamber"
+  },
+  {
+    "name": "exoskeleton1",
+    "output": {
+      "itemName": "ExoskeletonMk1",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "Servomotor",
+        "amount": 30
+      },
+      {
+        "itemName": "Capacitor",
+        "amount": 20
+      }
+    ],
+    "craftingTime": 2,
+    "crafter": "Armoury"
+  },
+  {
+    "name": "exoskeleton2",
+    "output": {
+      "itemName": "ExoskeletonMk2",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "MaglevCoupling",
+        "amount": 20
+      },
+      {
+        "itemName": "Coolant",
+        "amount": 20
+      }
+    ],
+    "craftingTime": 2,
+    "crafter": "Armoury"
+  },
+  {
+    "name": "exoskeleton3",
+    "output": {
+      "itemName": "ExoskeletonMk3",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "ChitinComposite",
+        "amount": 10
+      },
+      {
+        "itemName": "ChromaticAlloy",
+        "amount": 10
+      }
+    ],
+    "craftingTime": 2,
+    "crafter": "Armoury"
+  },
+  {
+    "name": "exosuit",
+    "output": {
+      "itemName": "Exosuit",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "AdvancedPlates",
+        "amount": 30
+      },
+      {
+        "itemName": "BackpackMk3",
+        "amount": 2
+      },
+      {
+        "itemName": "ExoskeletonMk3",
+        "amount": 2
+      }
+    ],
+    "craftingTime": 2,
+    "crafter": "Armoury"
+  },
+  {
+    "name": "graphene",
+    "output": {
+      "itemName": "Graphene",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "Graphite",
+        "amount": 1
+      }
+    ],
+    "craftingTime": 3,
+    "crafter": "Refinery"
+  },
+  {
+    "name": "graphitesynthesis",
+    "output": {
+      "itemName": "Graphite",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "Protomatter",
+        "amount": 2
+      }
+    ],
+    "craftingTime": 2,
+    "crafter": "Enrichment"
+  },
+  {
+    "name": "hullplates",
+    "output": {
+      "itemName": "HullPlates",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "TitaniumPlates",
+        "amount": 2
+      }
+    ],
+    "craftingTime": 4,
+    "crafter": "Assembler"
+  },
+  {
+    "name": "hydrogenfuel",
+    "output": {
+      "itemName": "HydrogenFuel",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "WaterIce",
+        "amount": 2
+      }
+    ],
+    "craftingTime": 6,
+    "crafter": "Refinery"
+  },
+  {
+    "name": "iridiumplates",
+    "output": {
+      "itemName": "IridiumPlates",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "IridiumOre",
+        "amount": 1
+      }
+    ],
+    "craftingTime": 3,
+    "crafter": "Refinery"
+  },
+  {
+    "name": "lightweightframe",
+    "output": {
+      "itemName": "LightweightFrame",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "TitaniumPlates",
+        "amount": 1
+      }
+    ],
+    "craftingTime": 2,
+    "crafter": "Assembler"
+  },
+  {
+    "name": "magneticcoils",
+    "output": {
+      "itemName": "MagneticCoils",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "NickelPlates",
+        "amount": 1
+      }
+    ],
+    "craftingTime": 2,
+    "crafter": "Assembler"
+  },
+  {
+    "name": "maglevcoupling",
+    "output": {
+      "itemName": "MaglevCoupling",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "Servomotor",
+        "amount": 1
+      },
+      {
+        "itemName": "Superalloy",
+        "amount": 1
+      }
+    ],
+    "craftingTime": 4,
+    "crafter": "Assembler"
+  },
+  {
+    "name": "maglevcouplingalt",
+    "output": {
+      "itemName": "MaglevCoupling",
+      "amount": 2
+    },
+    "inputs": [
+      {
+        "itemName": "BasicMotor",
+        "amount": 8
+      },
+      {
+        "itemName": "Superalloy",
+        "amount": 1
+      }
+    ],
+    "craftingTime": 2,
+    "crafter": "AdvancedAssembler"
+  },
+  {
+    "name": "magneticcoils2",
+    "output": {
+      "itemName": "MagneticCoils",
+      "amount": 8
+    },
+    "inputs": [
+      {
+        "itemName": "NickelPlates",
+        "amount": 2
+      },
+      {
+        "itemName": "CobaltPlates",
+        "amount": 2
+      }
+    ],
+    "craftingTime": 4,
+    "crafter": "Assembler"
+  },
+  {
+    "name": "missile",
+    "output": {
+      "itemName": "Missile",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "HullPlates",
+        "amount": 1
+      },
+      {
+        "itemName": "ContainmentCoil",
+        "amount": 1
+      },
+      {
+        "itemName": "Coolant",
+        "amount": 4
+      }
+    ],
+    "craftingTime": 6,
+    "crafter": "Assembler"
+  },
+  {
+    "name": "multisensor",
+    "output": {
+      "itemName": "Multisensor",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "ChromaticAlloy",
+        "amount": 3
+      },
+      {
+        "itemName": "Lonsdaleite",
+        "amount": 3
+      },
+      {
+        "itemName": "EncodedSimulationMatrix",
+        "amount": 1
+      },
+      {
+        "itemName": "SuperconductorCoil",
+        "amount": 1
+      }
+    ],
+    "craftingTime": 6,
+    "crafter": "AdvancedAssembler"
+  },
+  {
+    "name": "nickelplates",
+    "output": {
+      "itemName": "NickelPlates",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "NickelOre",
+        "amount": 1
+      }
+    ],
+    "craftingTime": 3,
+    "crafter": "Refinery"
+  },
+  {
+    "name": "nickelsynthesis",
+    "output": {
+      "itemName": "NickelOre",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "Protomatter",
+        "amount": 1
+      }
+    ],
+    "craftingTime": 2,
+    "crafter": "Enrichment"
+  },
+  {
+    "name": "nutrients",
+    "output": {
+      "itemName": "Nutrients",
+      "amount": 2
+    },
+    "inputs": [
+      {
+        "itemName": "Graphite",
+        "amount": 1
+      },
+      {
+        "itemName": "Silica",
+        "amount": 1
+      },
+      {
+        "itemName": "WaterIce",
+        "amount": 1
+      }
+    ],
+    "craftingTime": 1,
+    "crafter": "GrowthChamber"
+  },
+  {
+    "name": "observedstellarsurveydata",
+    "output": {
+      "itemName": "StellarSurveyData",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "AdvancedCircuits",
+        "amount": 1
+      }
+    ],
+    "craftingTime": 6,
+    "crafter": "DeepSpaceObservatory"
+  },
+  {
+    "name": "protomatter",
+    "output": {
+      "itemName": "Protomatter",
+      "amount": 1
+    },
+    "inputs": [],
+    "craftingTime": 1,
+    "crafter": "RelicSynthesizer"
+  },
+  {
+    "name": "reinforcedglass",
+    "output": {
+      "itemName": "ReinforcedGlass",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "Silica",
+        "amount": 2
+      }
+    ],
+    "craftingTime": 3,
+    "crafter": "Refinery"
+  },
+  {
+    "name": "reinforcedplate",
+    "output": {
+      "itemName": "ReinforcedPlates",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "HullPlates",
+        "amount": 6
+      },
+      {
+        "itemName": "Superalloy",
+        "amount": 3
+      }
+    ],
+    "craftingTime": 6,
+    "crafter": "Assembler"
+  },
+  {
+    "name": "reinforcedplatealt",
+    "output": {
+      "itemName": "ReinforcedPlates",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "HullPlates",
+        "amount": 3
+      },
+      {
+        "itemName": "Superalloy",
+        "amount": 3
+      }
+    ],
+    "craftingTime": 3,
+    "crafter": "AdvancedAssembler"
+  },
+  {
+    "name": "reliccapacitor",
+    "output": {
+      "itemName": "RelicCapacitor",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "Capacitor",
+        "amount": 1
+      },
+      {
+        "itemName": "RelicShard",
+        "amount": 1
+      }
+    ],
+    "craftingTime": 4,
+    "crafter": "Assembler"
+  },
+  {
+    "name": "relicshardsynthesis",
+    "output": {
+      "itemName": "RelicShard",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "Superalloy",
+        "amount": 1
+      }
+    ],
+    "craftingTime": 6,
+    "crafter": "RelicSynthesizer"
+  },
+  {
+    "name": "repairkit",
+    "output": {
+      "itemName": "RepairKit",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "LightweightFrame",
+        "amount": 1
+      },
+      {
+        "itemName": "NickelPlates",
+        "amount": 1
+      }
+    ],
+    "craftingTime": 1.5,
+    "crafter": "Assembler"
+  },
+  {
+    "name": "repairkitelectric",
+    "output": {
+      "itemName": "RepairKitElectric",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "MagneticCoils",
+        "amount": 10
+      },
+      {
+        "itemName": "Capacitor",
+        "amount": 10
+      }
+    ],
+    "craftingTime": 1.5,
+    "crafter": "Assembler"
+  },
+  {
+    "name": "repairkithull",
+    "output": {
+      "itemName": "RepairKitHull",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "HullPlates",
+        "amount": 5
+      },
+      {
+        "itemName": "LightweightFrame",
+        "amount": 5
+      }
+    ],
+    "craftingTime": 1.5,
+    "crafter": "Assembler"
+  },
+  {
+    "name": "servomotor",
+    "output": {
+      "itemName": "Servomotor",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "LightweightFrame",
+        "amount": 1
+      },
+      {
+        "itemName": "BasicMotor",
+        "amount": 4
+      },
+      {
+        "itemName": "Capacitor",
+        "amount": 1
+      }
+    ],
+    "craftingTime": 4,
+    "crafter": "Assembler"
+  },
+  {
+    "name": "servoplates",
+    "output": {
+      "itemName": "ServoPlates",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "ReinforcedPlates",
+        "amount": 2
+      },
+      {
+        "itemName": "MaglevCoupling",
+        "amount": 2
+      }
+    ],
+    "craftingTime": 6,
+    "crafter": "AdvancedAssembler"
+  },
+  {
+    "name": "silicasynthesis",
+    "output": {
+      "itemName": "Silica",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "Protomatter",
+        "amount": 1
+      }
+    ],
+    "craftingTime": 2,
+    "crafter": "Enrichment"
+  },
+  {
+    "name": "siliconwafers",
+    "output": {
+      "itemName": "SiliconWafers",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "Silica",
+        "amount": 1
+      }
+    ],
+    "craftingTime": 3,
+    "crafter": "Refinery"
+  },
+  {
+    "name": "strangewarpfuel",
+    "output": {
+      "itemName": "WarpFuel",
+      "amount": 2
+    },
+    "inputs": [
+      {
+        "itemName": "StrangeMatterCrystal",
+        "amount": 1
+      }
+    ],
+    "craftingTime": 8,
+    "crafter": "DeepSpaceObservatory"
+  },
+  {
+    "name": "superalloy",
+    "output": {
+      "itemName": "Superalloy",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "EnrichedTitaniumOre",
+        "amount": 1
+      },
+      {
+        "itemName": "EnrichedNickelOre",
+        "amount": 1
+      },
+      {
+        "itemName": "EnrichedCobaltOre",
+        "amount": 1
+      }
+    ],
+    "craftingTime": 4,
+    "crafter": "Enrichment"
+  },
+  {
+    "name": "superalloyframe",
+    "output": {
+      "itemName": "SuperalloyFrame",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "Superalloy",
+        "amount": 3
+      }
+    ],
+    "craftingTime": 12,
+    "crafter": "AdvancedAssembler"
+  },
+  {
+    "name": "superconductorcoil",
+    "output": {
+      "itemName": "SuperconductorCoil",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "MaglevCoupling",
+        "amount": 3
+      },
+      {
+        "itemName": "ContainmentCoil",
+        "amount": 3
+      },
+      {
+        "itemName": "Coolant",
+        "amount": 12
+      }
+    ],
+    "craftingTime": 12,
+    "crafter": "Assembler"
+  },
+  {
+    "name": "thruster",
+    "output": {
+      "itemName": "Thruster",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "MagneticCoils",
+        "amount": 5
+      },
+      {
+        "itemName": "TitaniumPlates",
+        "amount": 4
+      },
+      {
+        "itemName": "Servomotor",
+        "amount": 1
+      }
+    ],
+    "craftingTime": 5,
+    "crafter": "Assembler"
+  },
+  {
+    "name": "titaniumplates",
+    "output": {
+      "itemName": "TitaniumPlates",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "TitaniumOre",
+        "amount": 1
+      }
+    ],
+    "craftingTime": 3,
+    "crafter": "Refinery"
+  },
+  {
+    "name": "titaniumsynthesis",
+    "output": {
+      "itemName": "TitaniumOre",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "Protomatter",
+        "amount": 1
+      }
+    ],
+    "craftingTime": 2,
+    "crafter": "Enrichment"
+  },
+  {
+    "name": "warpfuel",
+    "output": {
+      "itemName": "WarpFuel",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "EnrichedFuel",
+        "amount": 2
+      },
+      {
+        "itemName": "ContainmentCoil",
+        "amount": 1
+      }
+    ],
+    "craftingTime": 12,
+    "crafter": "Enrichment"
+  },
+  {
+    "name": "watericesynthesis",
+    "output": {
+      "itemName": "WaterIce",
+      "amount": 1
+    },
+    "inputs": [
+      {
+        "itemName": "Protomatter",
+        "amount": 1
+      }
+    ],
+    "craftingTime": 2,
+    "crafter": "Enrichment"
+  },
+  {
+    "name": "xenoarchaearecycling",
+    "output": {
+      "itemName": "Xenoarchaea",
+      "amount": 2
+    },
+    "inputs": [
+      {
+        "itemName": "Xenoarchaea",
+        "amount": 1
+      },
+      {
+        "itemName": "Biomass",
+        "amount": 1
+      }
+    ],
+    "craftingTime": 2,
+    "crafter": "GrowthChamber"
+  },
+  {
+    "name": "xenobacteriarecycling",
+    "output": {
+      "itemName": "Xenobacteria",
+      "amount": 2
+    },
+    "inputs": [
+      {
+        "itemName": "Xenobacteria",
+        "amount": 1
+      },
+      {
+        "itemName": "Biomass",
+        "amount": 1
+      }
+    ],
+    "craftingTime": 2,
+    "crafter": "GrowthChamber"
+  },
+  {
+    "name": "xenoeukaryarecycling",
+    "output": {
+      "itemName": "Xenoeukarya",
+      "amount": 2
+    },
+    "inputs": [
+      {
+        "itemName": "Xenoeukarya",
+        "amount": 1
+      },
+      {
+        "itemName": "Biomass",
+        "amount": 1
+      }
+    ],
+    "craftingTime": 2,
+    "crafter": "GrowthChamber"
+  }
+]

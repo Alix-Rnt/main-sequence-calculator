@@ -1,0 +1,47 @@
+[
+  {
+    "Type": "Recipe",
+    "Name": "REC_Nutrients",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Recipe'",
+    "Package": "/Game/Data/Recipes/REC_Nutrients",
+    "Properties": {
+      "Name": "nutrients",
+      "Output": {
+        "Item": {
+          "ObjectName": "Item'ITEM_Nutrients'",
+          "ObjectPath": "/Game/Data/Items/ITEM_Nutrients.0"
+        },
+        "Amount": 2
+      },
+      "Inputs": [
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_Graphite'",
+            "ObjectPath": "/Game/Data/Items/ITEM_Graphite.0"
+          },
+          "Amount": 1
+        },
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_Silica'",
+            "ObjectPath": "/Game/Data/Items/ITEM_Silica.0"
+          },
+          "Amount": 1
+        },
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_WaterIce'",
+            "ObjectPath": "/Game/Data/Items/ITEM_WaterIce.0"
+          },
+          "Amount": 1
+        }
+      ],
+      "CraftingTime": 30,
+      "Crafter": {
+        "ObjectName": "Crafter'CRAFT_GrowthChamber'",
+        "ObjectPath": "/Game/Data/Crafters/CRAFT_GrowthChamber.0"
+      }
+    }
+  }
+]

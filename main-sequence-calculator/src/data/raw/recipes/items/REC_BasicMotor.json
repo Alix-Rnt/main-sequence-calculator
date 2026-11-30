@@ -1,0 +1,33 @@
+[
+  {
+    "Type": "Recipe",
+    "Name": "REC_BasicMotor",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Recipe'",
+    "Package": "/Game/Data/Recipes/REC_BasicMotor",
+    "Properties": {
+      "Name": "basicmotor",
+      "Output": {
+        "Item": {
+          "ObjectName": "Item'ITEM_BasicMotor'",
+          "ObjectPath": "/Game/Data/Items/ITEM_BasicMotor.0"
+        },
+        "Amount": 2
+      },
+      "Inputs": [
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_TitaniumPlates'",
+            "ObjectPath": "/Game/Data/Items/ITEM_TitaniumPlates.0"
+          },
+          "Amount": 1
+        }
+      ],
+      "CraftingTime": 60,
+      "Crafter": {
+        "ObjectName": "Crafter'CRAFT_Assembler'",
+        "ObjectPath": "/Game/Data/Crafters/CRAFT_Assembler.0"
+      }
+    }
+  }
+]

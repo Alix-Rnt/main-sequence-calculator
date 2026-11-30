@@ -1,0 +1,33 @@
+[
+  {
+    "Type": "Recipe",
+    "Name": "REC_NickelPlates",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Recipe'",
+    "Package": "/Game/Data/Recipes/REC_NickelPlates",
+    "Properties": {
+      "Name": "nickelplates",
+      "Output": {
+        "Item": {
+          "ObjectName": "Item'ITEM_NickelPlates'",
+          "ObjectPath": "/Game/Data/Items/ITEM_NickelPlates.0"
+        },
+        "Amount": 1
+      },
+      "Inputs": [
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_NickelOre'",
+            "ObjectPath": "/Game/Data/Items/ITEM_NickelOre.0"
+          },
+          "Amount": 1
+        }
+      ],
+      "CraftingTime": 90,
+      "Crafter": {
+        "ObjectName": "Crafter'CRAFT_Refinery'",
+        "ObjectPath": "/Game/Data/Crafters/CRAFT_Refinery.0"
+      }
+    }
+  }
+]

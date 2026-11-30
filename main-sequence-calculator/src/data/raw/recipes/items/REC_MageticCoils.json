@@ -1,0 +1,33 @@
+[
+  {
+    "Type": "Recipe",
+    "Name": "REC_MageticCoils",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Recipe'",
+    "Package": "/Game/Data/Recipes/REC_MageticCoils",
+    "Properties": {
+      "Name": "magneticcoils",
+      "Output": {
+        "Item": {
+          "ObjectName": "Item'ITEM_MagneticCoils'",
+          "ObjectPath": "/Game/Data/Items/ITEM_MagneticCoils.0"
+        },
+        "Amount": 1
+      },
+      "Inputs": [
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_NickelPlates'",
+            "ObjectPath": "/Game/Data/Items/ITEM_NickelPlates.0"
+          },
+          "Amount": 1
+        }
+      ],
+      "CraftingTime": 60,
+      "Crafter": {
+        "ObjectName": "Crafter'CRAFT_Assembler'",
+        "ObjectPath": "/Game/Data/Crafters/CRAFT_Assembler.0"
+      }
+    }
+  }
+]

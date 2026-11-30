@@ -1,0 +1,56 @@
+[
+  {
+    "Type": "Recipe",
+    "Name": "REC_AlphaProtein",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Recipe'",
+    "Package": "/Game/Data/Recipes/REC_AlphaProtein",
+    "Properties": {
+      "Name": "alphaprotein",
+      "Output": {
+        "Item": {
+          "ObjectName": "Item'ITEM_AlphaProtein'",
+          "ObjectPath": "/Game/Data/Items/ITEM_AlphaProtein.0"
+        },
+        "Amount": 1
+      },
+      "ExtraOutputs": [
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_Biomass'",
+            "ObjectPath": "/Game/Data/Items/ITEM_Biomass.0"
+          },
+          "Amount": 1
+        }
+      ],
+      "Inputs": [
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_Xenoeukarya'",
+            "ObjectPath": "/Game/Data/Items/ITEM_Xenoeukarya.0"
+          },
+          "Amount": 1
+        },
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_Enzyme'",
+            "ObjectPath": "/Game/Data/Items/ITEM_Enzyme.0"
+          },
+          "Amount": 1
+        },
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_Nutrients'",
+            "ObjectPath": "/Game/Data/Items/ITEM_Nutrients.0"
+          },
+          "Amount": 2
+        }
+      ],
+      "CraftingTime": 120,
+      "Crafter": {
+        "ObjectName": "Crafter'CRAFT_GrowthChamber'",
+        "ObjectPath": "/Game/Data/Crafters/CRAFT_GrowthChamber.0"
+      }
+    }
+  }
+]

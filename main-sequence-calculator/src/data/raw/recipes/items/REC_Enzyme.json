@@ -1,0 +1,49 @@
+[
+  {
+    "Type": "Recipe",
+    "Name": "REC_Enzyme",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Recipe'",
+    "Package": "/Game/Data/Recipes/REC_Enzyme",
+    "Properties": {
+      "Name": "Enzyme",
+      "Output": {
+        "Item": {
+          "ObjectName": "Item'ITEM_Enzyme'",
+          "ObjectPath": "/Game/Data/Items/ITEM_Enzyme.0"
+        },
+        "Amount": 1
+      },
+      "ExtraOutputs": [
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_Biomass'",
+            "ObjectPath": "/Game/Data/Items/ITEM_Biomass.0"
+          },
+          "Amount": 1
+        }
+      ],
+      "Inputs": [
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_Xenobacteria'",
+            "ObjectPath": "/Game/Data/Items/ITEM_Xenobacteria.0"
+          },
+          "Amount": 1
+        },
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_Nutrients'",
+            "ObjectPath": "/Game/Data/Items/ITEM_Nutrients.0"
+          },
+          "Amount": 2
+        }
+      ],
+      "CraftingTime": 60,
+      "Crafter": {
+        "ObjectName": "Crafter'CRAFT_GrowthChamber'",
+        "ObjectPath": "/Game/Data/Crafters/CRAFT_GrowthChamber.0"
+      }
+    }
+  }
+]

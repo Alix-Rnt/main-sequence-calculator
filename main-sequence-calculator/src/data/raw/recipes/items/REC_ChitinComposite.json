@@ -1,0 +1,54 @@
+[
+  {
+    "Type": "Recipe",
+    "Name": "REC_ChitinComposite",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Recipe'",
+    "Package": "/Game/Data/Recipes/REC_ChitinComposite",
+    "Properties": {
+      "Name": "chitincomposite",
+      "Output": {
+        "Item": {
+          "ObjectName": "Item'ITEM_ChitinComposite'",
+          "ObjectPath": "/Game/Data/Items/ITEM_ChitinComposite.0"
+        },
+        "Amount": 1
+      },
+      "Inputs": [
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_Biolattice'",
+            "ObjectPath": "/Game/Data/Items/ITEM_Biolattice.0"
+          },
+          "Amount": 6
+        },
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_Graphene'",
+            "ObjectPath": "/Game/Data/Items/ITEM_Graphene.0"
+          },
+          "Amount": 3
+        },
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_ReinforcedGlass'",
+            "ObjectPath": "/Game/Data/Items/ITEM_ReinforcedGlass.0"
+          },
+          "Amount": 3
+        },
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_Enzyme'",
+            "ObjectPath": "/Game/Data/Items/ITEM_Enzyme.0"
+          },
+          "Amount": 12
+        }
+      ],
+      "CraftingTime": 360,
+      "Crafter": {
+        "ObjectName": "Crafter'CRAFT_AdvancedAssembler'",
+        "ObjectPath": "/Game/Data/Crafters/CRAFT_AdvancedAssembler.0"
+      }
+    }
+  }
+]

@@ -1,0 +1,33 @@
+[
+  {
+    "Type": "Recipe",
+    "Name": "REC_EnrichedNickelOre",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Recipe'",
+    "Package": "/Game/Data/Recipes/REC_EnrichedNickelOre",
+    "Properties": {
+      "Name": "enrichednickelore",
+      "Output": {
+        "Item": {
+          "ObjectName": "Item'ITEM_EnrichedNickelOre'",
+          "ObjectPath": "/Game/Data/Items/ITEM_EnrichedNickelOre.0"
+        },
+        "Amount": 2
+      },
+      "Inputs": [
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_NickelOre'",
+            "ObjectPath": "/Game/Data/Items/ITEM_NickelOre.0"
+          },
+          "Amount": 3
+        }
+      ],
+      "CraftingTime": 90,
+      "Crafter": {
+        "ObjectName": "Crafter'CRAFT_Enrichment'",
+        "ObjectPath": "/Game/Data/Crafters/CRAFT_Enrichment.0"
+      }
+    }
+  }
+]

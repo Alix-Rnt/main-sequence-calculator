@@ -1,0 +1,33 @@
+[
+  {
+    "Type": "Recipe",
+    "Name": "REC_IridiumPlates",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Recipe'",
+    "Package": "/Game/Data/Recipes/REC_IridiumPlates",
+    "Properties": {
+      "Name": "iridiumplates",
+      "Output": {
+        "Item": {
+          "ObjectName": "Item'ITEM_IridiumPlates'",
+          "ObjectPath": "/Game/Data/Items/ITEM_IridiumPlates.0"
+        },
+        "Amount": 1
+      },
+      "Inputs": [
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_IridiumOre'",
+            "ObjectPath": "/Game/Data/Items/ITEM_IridiumOre.0"
+          },
+          "Amount": 1
+        }
+      ],
+      "CraftingTime": 90,
+      "Crafter": {
+        "ObjectName": "Crafter'CRAFT_Refinery'",
+        "ObjectPath": "/Game/Data/Crafters/CRAFT_Refinery.0"
+      }
+    }
+  }
+]

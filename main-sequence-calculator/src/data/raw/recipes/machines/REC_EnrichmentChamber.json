@@ -1,0 +1,42 @@
+[
+  {
+    "Type": "Recipe",
+    "Name": "REC_EnrichmentChamber",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Recipe'",
+    "Package": "/Game/Data/Recipes/Machines/REC_EnrichmentChamber",
+    "Properties": {
+      "Output": {
+        "Amount": 1
+      },
+      "Inputs": [
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_TitaniumPlates'",
+            "ObjectPath": "/Game/Data/Items/ITEM_TitaniumPlates.0"
+          },
+          "Amount": 6
+        },
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_LightweightFrame'",
+            "ObjectPath": "/Game/Data/Items/ITEM_LightweightFrame.0"
+          },
+          "Amount": 4
+        },
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_MagneticCoils'",
+            "ObjectPath": "/Game/Data/Items/ITEM_MagneticCoils.0"
+          },
+          "Amount": 8
+        }
+      ],
+      "CraftingTime": 45,
+      "Crafter": {
+        "ObjectName": "Crafter'CRAFT_Assembler'",
+        "ObjectPath": "/Game/Data/Crafters/CRAFT_Assembler.0"
+      }
+    }
+  }
+]

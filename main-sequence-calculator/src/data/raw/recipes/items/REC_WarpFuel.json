@@ -1,0 +1,40 @@
+[
+  {
+    "Type": "Recipe",
+    "Name": "REC_WarpFuel",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Recipe'",
+    "Package": "/Game/Data/Recipes/REC_WarpFuel",
+    "Properties": {
+      "Name": "warpfuel",
+      "Output": {
+        "Item": {
+          "ObjectName": "Item'ITEM_WarpFuel'",
+          "ObjectPath": "/Game/Data/Items/ITEM_WarpFuel.0"
+        },
+        "Amount": 1
+      },
+      "Inputs": [
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_EnrichedFuel'",
+            "ObjectPath": "/Game/Data/Items/ITEM_EnrichedFuel.0"
+          },
+          "Amount": 2
+        },
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_ContainmentCoil'",
+            "ObjectPath": "/Game/Data/Items/ITEM_ContainmentCoil.0"
+          },
+          "Amount": 1
+        }
+      ],
+      "CraftingTime": 360,
+      "Crafter": {
+        "ObjectName": "Crafter'CRAFT_Enrichment'",
+        "ObjectPath": "/Game/Data/Crafters/CRAFT_Enrichment.0"
+      }
+    }
+  }
+]

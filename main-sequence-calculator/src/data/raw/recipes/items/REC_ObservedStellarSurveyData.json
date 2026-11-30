@@ -1,0 +1,33 @@
+[
+  {
+    "Type": "Recipe",
+    "Name": "REC_ObservedStellarSurveyData",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Recipe'",
+    "Package": "/Game/Data/Recipes/REC_ObservedStellarSurveyData",
+    "Properties": {
+      "Name": "observedstellarsurveydata",
+      "Output": {
+        "Item": {
+          "ObjectName": "Item'ITEM_StellarSurveyData'",
+          "ObjectPath": "/Game/Data/Items/ITEM_StellarSurveyData.0"
+        },
+        "Amount": 1
+      },
+      "Inputs": [
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_AdvancedCircuits'",
+            "ObjectPath": "/Game/Data/Items/ITEM_AdvancedCircuits.0"
+          },
+          "Amount": 1
+        }
+      ],
+      "CraftingTime": 180,
+      "Crafter": {
+        "ObjectName": "Crafter'CRAFT_DeepSpaceObservatory'",
+        "ObjectPath": "/Game/Data/Crafters/CRAFT_DeepSpaceObservatory.0"
+      }
+    }
+  }
+]

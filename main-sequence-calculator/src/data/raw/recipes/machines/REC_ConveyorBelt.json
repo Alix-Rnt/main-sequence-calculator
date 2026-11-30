@@ -1,0 +1,35 @@
+[
+  {
+    "Type": "Recipe",
+    "Name": "REC_ConveyorBelt",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Recipe'",
+    "Package": "/Game/Data/Recipes/Machines/REC_ConveyorBelt",
+    "Properties": {
+      "Output": {
+        "Amount": 1
+      },
+      "Inputs": [
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_TitaniumPlates'",
+            "ObjectPath": "/Game/Data/Items/ITEM_TitaniumPlates.0"
+          },
+          "Amount": 1
+        },
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_MagneticCoils'",
+            "ObjectPath": "/Game/Data/Items/ITEM_MagneticCoils.0"
+          },
+          "Amount": 1
+        }
+      ],
+      "CraftingTime": 30,
+      "Crafter": {
+        "ObjectName": "Crafter'CRAFT_Assembler'",
+        "ObjectPath": "/Game/Data/Crafters/CRAFT_Assembler.0"
+      }
+    }
+  }
+]

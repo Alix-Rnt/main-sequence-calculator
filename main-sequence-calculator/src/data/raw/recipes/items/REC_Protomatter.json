@@ -1,0 +1,24 @@
+[
+  {
+    "Type": "Recipe",
+    "Name": "REC_Protomatter",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Recipe'",
+    "Package": "/Game/Data/Recipes/REC_Protomatter",
+    "Properties": {
+      "Name": "protomatter",
+      "Output": {
+        "Item": {
+          "ObjectName": "Item'ITEM_Protomatter'",
+          "ObjectPath": "/Game/Data/Items/ITEM_Protomatter.0"
+        },
+        "Amount": 1
+      },
+      "CraftingTime": 30,
+      "Crafter": {
+        "ObjectName": "Crafter'CRAFT_RelicSynthesizer'",
+        "ObjectPath": "/Game/Data/Crafters/CRAFT_RelicSynthesizer.0"
+      }
+    }
+  }
+]

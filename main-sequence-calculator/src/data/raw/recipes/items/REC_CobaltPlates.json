@@ -1,0 +1,33 @@
+[
+  {
+    "Type": "Recipe",
+    "Name": "REC_CobaltPlates",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Recipe'",
+    "Package": "/Game/Data/Recipes/REC_CobaltPlates",
+    "Properties": {
+      "Name": "cobaltplates",
+      "Output": {
+        "Item": {
+          "ObjectName": "Item'ITEM_CobaltPlates'",
+          "ObjectPath": "/Game/Data/Items/ITEM_CobaltPlates.0"
+        },
+        "Amount": 1
+      },
+      "Inputs": [
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_CobaltOre'",
+            "ObjectPath": "/Game/Data/Items/ITEM_CobaltOre.0"
+          },
+          "Amount": 1
+        }
+      ],
+      "CraftingTime": 90,
+      "Crafter": {
+        "ObjectName": "Crafter'CRAFT_Refinery'",
+        "ObjectPath": "/Game/Data/Crafters/CRAFT_Refinery.0"
+      }
+    }
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "Type": "Recipe",
+    "Name": "REC_Servomotor",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Recipe'",
+    "Package": "/Game/Data/Recipes/REC_Servomotor",
+    "Properties": {
+      "Name": "servomotor",
+      "Output": {
+        "Item": {
+          "ObjectName": "Item'ITEM_Servomotor'",
+          "ObjectPath": "/Game/Data/Items/ITEM_Servomotor.0"
+        },
+        "Amount": 1
+      },
+      "Inputs": [
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_LightweightFrame'",
+            "ObjectPath": "/Game/Data/Items/ITEM_LightweightFrame.0"
+          },
+          "Amount": 1
+        },
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_BasicMotor'",
+            "ObjectPath": "/Game/Data/Items/ITEM_BasicMotor.0"
+          },
+          "Amount": 4
+        },
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_Capacitor'",
+            "ObjectPath": "/Game/Data/Items/ITEM_Capacitor.0"
+          },
+          "Amount": 1
+        }
+      ],
+      "CraftingTime": 120,
+      "Crafter": {
+        "ObjectName": "Crafter'CRAFT_Assembler'",
+        "ObjectPath": "/Game/Data/Crafters/CRAFT_Assembler.0"
+      }
+    }
+  }
+]

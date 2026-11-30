@@ -1,0 +1,47 @@
+[
+  {
+    "Type": "Recipe",
+    "Name": "REC_Thruster",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Recipe'",
+    "Package": "/Game/Data/Recipes/REC_Thruster",
+    "Properties": {
+      "Name": "thruster",
+      "Output": {
+        "Item": {
+          "ObjectName": "Item'ITEM_Thruster'",
+          "ObjectPath": "/Game/Data/Items/ITEM_Thruster.0"
+        },
+        "Amount": 1
+      },
+      "Inputs": [
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_MagneticCoils'",
+            "ObjectPath": "/Game/Data/Items/ITEM_MagneticCoils.0"
+          },
+          "Amount": 5
+        },
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_TitaniumPlates'",
+            "ObjectPath": "/Game/Data/Items/ITEM_TitaniumPlates.0"
+          },
+          "Amount": 4
+        },
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_Servomotor'",
+            "ObjectPath": "/Game/Data/Items/ITEM_Servomotor.0"
+          },
+          "Amount": 1
+        }
+      ],
+      "CraftingTime": 150,
+      "Crafter": {
+        "ObjectName": "Crafter'CRAFT_Assembler'",
+        "ObjectPath": "/Game/Data/Crafters/CRAFT_Assembler.0"
+      }
+    }
+  }
+]

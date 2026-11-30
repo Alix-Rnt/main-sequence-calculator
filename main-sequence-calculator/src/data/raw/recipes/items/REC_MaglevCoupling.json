@@ -1,0 +1,40 @@
+[
+  {
+    "Type": "Recipe",
+    "Name": "REC_MaglevCoupling",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Recipe'",
+    "Package": "/Game/Data/Recipes/REC_MaglevCoupling",
+    "Properties": {
+      "Name": "maglevcoupling",
+      "Output": {
+        "Item": {
+          "ObjectName": "Item'ITEM_MaglevCoupling'",
+          "ObjectPath": "/Game/Data/Items/ITEM_MaglevCoupling.0"
+        },
+        "Amount": 1
+      },
+      "Inputs": [
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_Servomotor'",
+            "ObjectPath": "/Game/Data/Items/ITEM_Servomotor.0"
+          },
+          "Amount": 1
+        },
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_Superalloy'",
+            "ObjectPath": "/Game/Data/Items/ITEM_Superalloy.0"
+          },
+          "Amount": 1
+        }
+      ],
+      "CraftingTime": 120,
+      "Crafter": {
+        "ObjectName": "Crafter'CRAFT_Assembler'",
+        "ObjectPath": "/Game/Data/Crafters/CRAFT_Assembler.0"
+      }
+    }
+  }
+]

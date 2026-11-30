@@ -1,0 +1,37 @@
+[
+  {
+    "Type": "Recipe",
+    "Name": "REC_StrangeWarpFuel",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Recipe'",
+    "Package": "/Game/Data/Recipes/REC_StrangeWarpFuel",
+    "Properties": {
+      "Name": "strangewarpfuel",
+      "OverrideIcon": {
+        "ObjectName": "Texture2D'T_StrangeMatterCrystal'",
+        "ObjectPath": "/Game/Editor/IconRender/T_StrangeMatterCrystal.0"
+      },
+      "Output": {
+        "Item": {
+          "ObjectName": "Item'ITEM_WarpFuel'",
+          "ObjectPath": "/Game/Data/Items/ITEM_WarpFuel.0"
+        },
+        "Amount": 2
+      },
+      "Inputs": [
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_StrangeMatterCrystal'",
+            "ObjectPath": "/Game/Data/Items/ITEM_StrangeMatterCrystal.0"
+          },
+          "Amount": 1
+        }
+      ],
+      "CraftingTime": 240,
+      "Crafter": {
+        "ObjectName": "Crafter'CRAFT_DeepSpaceObservatory'",
+        "ObjectPath": "/Game/Data/Crafters/CRAFT_DeepSpaceObservatory.0"
+      }
+    }
+  }
+]

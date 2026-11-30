@@ -1,0 +1,33 @@
+[
+  {
+    "Type": "Recipe",
+    "Name": "REC_RelicShardSynthesis",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Recipe'",
+    "Package": "/Game/Data/Recipes/REC_RelicShardSynthesis",
+    "Properties": {
+      "Name": "relicshardsynthesis",
+      "Output": {
+        "Item": {
+          "ObjectName": "Item'ITEM_RelicShard'",
+          "ObjectPath": "/Game/Data/Items/ITEM_RelicShard.0"
+        },
+        "Amount": 1
+      },
+      "Inputs": [
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_Superalloy'",
+            "ObjectPath": "/Game/Data/Items/ITEM_Superalloy.0"
+          },
+          "Amount": 1
+        }
+      ],
+      "CraftingTime": 180,
+      "Crafter": {
+        "ObjectName": "Crafter'CRAFT_RelicSynthesizer'",
+        "ObjectPath": "/Game/Data/Crafters/CRAFT_RelicSynthesizer.0"
+      }
+    }
+  }
+]

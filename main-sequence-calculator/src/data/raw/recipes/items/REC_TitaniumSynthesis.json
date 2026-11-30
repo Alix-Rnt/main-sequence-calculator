@@ -1,0 +1,33 @@
+[
+  {
+    "Type": "Recipe",
+    "Name": "REC_TitaniumSynthesis",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Recipe'",
+    "Package": "/Game/Data/Recipes/REC_TitaniumSynthesis",
+    "Properties": {
+      "Name": "titaniumsynthesis",
+      "Output": {
+        "Item": {
+          "ObjectName": "Item'ITEM_TitaniumOre'",
+          "ObjectPath": "/Game/Data/Items/ITEM_TitaniumOre.0"
+        },
+        "Amount": 1
+      },
+      "Inputs": [
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_Protomatter'",
+            "ObjectPath": "/Game/Data/Items/ITEM_Protomatter.0"
+          },
+          "Amount": 1
+        }
+      ],
+      "CraftingTime": 60,
+      "Crafter": {
+        "ObjectName": "Crafter'CRAFT_Enrichment'",
+        "ObjectPath": "/Game/Data/Crafters/CRAFT_Enrichment.0"
+      }
+    }
+  }
+]

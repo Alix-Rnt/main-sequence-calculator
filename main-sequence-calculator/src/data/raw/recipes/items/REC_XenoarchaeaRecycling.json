@@ -1,0 +1,40 @@
+[
+  {
+    "Type": "Recipe",
+    "Name": "REC_XenoarchaeaRecycling",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Recipe'",
+    "Package": "/Game/Data/Recipes/REC_XenoarchaeaRecycling",
+    "Properties": {
+      "Name": "xenoarchaearecycling",
+      "Output": {
+        "Item": {
+          "ObjectName": "Item'ITEM_Xenoarchaea'",
+          "ObjectPath": "/Game/Data/Items/ITEM_Xenoarchaea.0"
+        },
+        "Amount": 2
+      },
+      "Inputs": [
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_Xenoarchaea'",
+            "ObjectPath": "/Game/Data/Items/ITEM_Xenoarchaea.0"
+          },
+          "Amount": 1
+        },
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_Biomass'",
+            "ObjectPath": "/Game/Data/Items/ITEM_Biomass.0"
+          },
+          "Amount": 1
+        }
+      ],
+      "CraftingTime": 60,
+      "Crafter": {
+        "ObjectName": "Crafter'CRAFT_GrowthChamber'",
+        "ObjectPath": "/Game/Data/Crafters/CRAFT_GrowthChamber.0"
+      }
+    }
+  }
+]

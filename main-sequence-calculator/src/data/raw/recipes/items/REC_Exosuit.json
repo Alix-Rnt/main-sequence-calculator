@@ -1,0 +1,47 @@
+[
+  {
+    "Type": "Recipe",
+    "Name": "REC_Exosuit",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Recipe'",
+    "Package": "/Game/Data/Recipes/REC_Exosuit",
+    "Properties": {
+      "Name": "exosuit",
+      "Output": {
+        "Item": {
+          "ObjectName": "Item'ITEM_Exosuit'",
+          "ObjectPath": "/Game/Data/Items/ITEM_Exosuit.0"
+        },
+        "Amount": 1
+      },
+      "Inputs": [
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_AdvancedPlates'",
+            "ObjectPath": "/Game/Data/Items/ITEM_AdvancedPlates.0"
+          },
+          "Amount": 30
+        },
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_BackpackMk3'",
+            "ObjectPath": "/Game/Data/Items/ITEM_BackpackMk3.0"
+          },
+          "Amount": 2
+        },
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_ExoskeletonMk3'",
+            "ObjectPath": "/Game/Data/Items/ITEM_ExoskeletonMk3.0"
+          },
+          "Amount": 2
+        }
+      ],
+      "CraftingTime": 60,
+      "Crafter": {
+        "ObjectName": "Crafter'CRAFT_Armoury'",
+        "ObjectPath": "/Game/Data/Crafters/CRAFT_Armoury.0"
+      }
+    }
+  }
+]

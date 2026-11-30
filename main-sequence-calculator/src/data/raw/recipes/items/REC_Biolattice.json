@@ -1,0 +1,47 @@
+[
+  {
+    "Type": "Recipe",
+    "Name": "REC_Biolattice",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'Recipe'",
+    "Package": "/Game/Data/Recipes/REC_Biolattice",
+    "Properties": {
+      "Name": "biolattice",
+      "Output": {
+        "Item": {
+          "ObjectName": "Item'ITEM_Biolattice'",
+          "ObjectPath": "/Game/Data/Items/ITEM_Biolattice.0"
+        },
+        "Amount": 1
+      },
+      "Inputs": [
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_AlphaProtein'",
+            "ObjectPath": "/Game/Data/Items/ITEM_AlphaProtein.0"
+          },
+          "Amount": 2
+        },
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_BetaProtein'",
+            "ObjectPath": "/Game/Data/Items/ITEM_BetaProtein.0"
+          },
+          "Amount": 2
+        },
+        {
+          "Item": {
+            "ObjectName": "Item'ITEM_Nutrients'",
+            "ObjectPath": "/Game/Data/Items/ITEM_Nutrients.0"
+          },
+          "Amount": 4
+        }
+      ],
+      "CraftingTime": 120,
+      "Crafter": {
+        "ObjectName": "Crafter'CRAFT_GrowthChamber'",
+        "ObjectPath": "/Game/Data/Crafters/CRAFT_GrowthChamber.0"
+      }
+    }
+  }
+]
